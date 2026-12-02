@@ -6,7 +6,7 @@ Vérifier l'affichage du site sur différents appareils.
 
 ## User Story
 
-En tant que référent qualité, je veux tester l'affichage du site sur ordinateur, tablette et téléphone afin de garantir une bonne expérience utilisateur.
+En tant que référent qualité, je veux tester l'affichage du site sur ordinateur et téléphone afin de garantir une bonne expérience utilisateur.
 
 ## Critères d'acceptation
 
