@@ -29,12 +29,13 @@ Visibilité du contenu / Point d'honneur sur l'accessibilité
 
 # Organisation de l'équipe et planning des jalons (S0)
 Romain : Scrum Master  
-Lucas et Angelo : Référent qualité
-Jeremy : Référent livraison
-Equipe LARJ : Developpeur
+Lucas et Angelo : Référent qualité  
+Jeremy : Référent livraison  
+Equipe LARJ : Developpeur  
 
 # Estimation de charge (en jours) par lot
 | Rôle | Activité | Charge estimée |
+| - | - | - |
 | Scrum Master | Anime le daily, tient le tableau à jour, remonte les blocages | 2 jour / semaine |
 | Réferent Qualité | Vérifie la définition de « terminé », l'accessibilité et les conventions avant fusion | 1 jour / semaine |
 | Référent Livraison | Prépare la démo, la version livrée et la note de version | 1 jour / semaine |
