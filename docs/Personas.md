@@ -1,5 +1,6 @@
 # Jean Bob 
 | Rubrique | Contenu |
+| - | - |
 | Prénom et une phrase qui le résume | Jean Bob / Passionné de nature et de l'air frais |
 | Âge, situation, rapport à la randonnée | 68 ans / Retraité en vacances / Fais des petites marches pour entretenir sa santé |
 | Appareil et conditions d'usage (où, quand, quel réseau) | Utilise son téléphone le plus souvent uniquement pour passer des appels / Il a uniquement un Facebook |
@@ -11,6 +12,7 @@
 
 # Pierre
 | Rubrique | Contenu |
+| - | - |
 | Prénom et une phrase qui le résume | Pierre / Traileur |
 | Âge, situation, rapport à la randonnée | 35 ans / Auto-entrepreneur dans la vente / Prépare des courses comme le grand raid ... |
 | Appareil et conditions d'usage (où, quand, quel réseau) | Utilise son téléphone le plus souvent uniquement pour putiliser les réseaux sociaux / Il a : Facebook, Instagram, Whatsapp, Tiktok, ... |
@@ -22,6 +24,7 @@
 
 # Marjorie
 | Rubrique | Contenu |
+| - | - |
 | Prénom et une phrase qui le résume | Marjorie / maman (mamie) connectée |
 | Âge, situation, rapport à la randonnée | 50 ans / Secrétaire / Aime la marche |
 | Appareil et conditions d'usage (où, quand, quel réseau) | Utilise son téléphone le plus souvent uniquement pour putiliser les réseaux sociaux / Elle a : Facebook, Instagram, Whatsapp, Tiktok, ... |
