@@ -18,13 +18,15 @@ __
 # 2. Décisions prises
 La première version :  
     - Ne contiendra que quelques sentiers (mise en place de Template)  
-    - Sera en français  
+    - Sera en français (pas de traduction pour le moment) 
+    - Met en place la charte graphique de l'association  
 
 __  
 # 3. Questions restées ouvertes — qui répond, pour quand
-Le budget sera fixé avec le trésorier.  
+Le budget sera fixé avec le trésorier le plus rapidement possible.  
 
 __  
 # 4. Prochaine étape et date
-Concevoir une maquette pour le site internet et pour la web app : 8 decembre
+Réaliser le cadrage avant de concevoir la maquette : *Début : 30 novembre*  
+Concevoir une maquette pour le site internet et pour la web app : *Début estimé : 8 decembre*  
 Pour le premier jet (Première présentation) : avant Noël
