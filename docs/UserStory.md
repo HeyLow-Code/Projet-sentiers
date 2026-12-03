@@ -18,7 +18,7 @@ Maquette liée : *Maquette page agenda*
 
 
 
-# Contacter l'association, adhérer
+# 	Voir la fiche détaillée : description, étapes, équipement, accès, galerie
 
 En tant que randonneur, je consuter les informations sur un sentier, afin de choisir un parcours adapté.
 
