@@ -29,7 +29,7 @@
 | - | - |
 | **Prénom et une phrase qui le résume** | Marjorie / maman (mamie) connectée |
 | **Âge, situation, rapport à la randonnée** | 50 ans / Secrétaire / Aime la marche |
-| **Appareil et conditions d'usage** | Utilise son téléphone le plus souvent uniquement pour putiliser les réseaux sociaux / Elle a : Facebook, Instagram, Whatsapp, Tiktok, ... |
+| **Appareil et conditions d'usage** | Utilise son téléphone le plus souvent uniquement pour utiliser les réseaux sociaux / Elle a : Facebook, Instagram, Whatsapp, Tiktok, ... |
 | **Aisance avec le numérique** | Elle se débrouille plutôt bien (3-4) |
 | **Ce qu'il veut faire sur le site ou l'application** | Bouger un peu de son bureau / rencontrer des personnes comme elle qui souhaitent faire une marche de temps en temps / découvir un peu les sentiers de l'île |
 | **Ce qui le freine ou l'agace aujourd'hui** | À des horaires de bureau donc disponibles que certains weekends / sur-estime son niveau pour les sentiers / Malvoyante |
@@ -61,7 +61,7 @@
 | **Accessibilité au premier regard** | à peine lisible (texte dense) | Bien visible sauf à certains endroits | Très bon |
 | **Poids de la page d'accueil** | 18.4 kB | 1.2 kB | 301 kB |
 | **Ce qu'on veut reprendre** | Carte interactive | Carte interactive qui bouge avec le dénivelé | Un peu la présentation |
-| **Ce qu'on veut éviter** | Beaucoup de textes | le manque de lisibilité qui pourrait apparaître comme brouillon | - |
+| **Ce qu'on veut éviter** | Beaucoup de textes | le manque de lisibilité qui pourrait apparaître comme brouillon | Parcours utilisateur trop long |
 
 --
 
