@@ -27,6 +27,9 @@ Projet-sentiers
 |-- .gitignore
 |-- docs/
    |-- CompteRendu.md
+   |-- NoteCadrage.md
+   |-- Personas.md
+   |-- UserStory.md
 ```
 ## Équipe et rôles :
 **Sprint 1 :**  
