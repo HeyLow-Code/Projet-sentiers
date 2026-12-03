@@ -123,7 +123,8 @@ Critères d'acceptation :
 Maquette liée : /
 
 
-# Lire les actualités et l'agenda (B10)
+# B10
+- Lire les actualités et l'agenda (B10)
 
 En tant que randonneur, je veux consulter l'actualité de l'association afin de préparer mes sorties.   
 
