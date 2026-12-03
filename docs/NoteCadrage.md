@@ -1,42 +1,82 @@
-# Contexte et commanditaire
-Secrétaire d’une association qui souhaite moderniser sa visibilité en ligne (site internet, web app, …). Elle voudrait aussi que les réservations ne se fassent plus par téléphone mais par le site directement.
+# NOTE DE CADRAGE – PROJET SENTIERS
 
-# Objectifs du projet
-• Réaliser un site internet
-• Réaliser une web app
-• Le rendre accessible pour tous
+**Projet :** Sentiers  
+**Commanditaire :** Association de Randonnée
 
-# Utilisateurs cibles
-| Nom | Besoin | Frein |
-| - | - | - |
-| Jean Bob | Veut entretenir sa santé | Retissent à l'idée de s'inscrire en ligne |
-| Pierre | Prepare des trails | Sort d'une grosse blessure |
-| Marjorie | Besoin de bouger car trop assise derrière son bureau | Ses horaires de bureaux font qu'elle peut travailler aussi le samedi |
+## 1. Contexte et commanditaire
 
-# Périmètre : ce qui est inclus / ce qui est exclu
-| Inclus | Exclu |
-| - | - |
-| Inscription aux sorties | Paiement de l'assurance |
-| Les sentiers de La Réunion | Les sentiers d'ailleurs |
-| Accessible pout tous | Traduction dans toutes les langues |
+L'association de randonnée de l'île souhaite moderniser son site Internet, actuellement ancien et peu adapté aux mobiles. Les informations sur les randonnées sont dispersées et les inscriptions se font par téléphone.
 
-# Contraintes : délais, technique, accessibilité, RGPD, éco-conception
-Délais assez courts, 
+## 2. Objectifs du projet
 
-# Risques et parades
-Injection de code dans le remplissage du formulaire / mise en place de formulaire sécurisé
-Visibilité du contenu / Point d'honneur sur l'accessibilité
+- Créer un site vitrine moderne et administrable.
+- Faciliter la recherche de randonnées.
+- Permettre aux utilisateurs de s'inscrire aux sorties en ligne.
 
-# Organisation de l'équipe et planning des jalons (S0)
-Romain : Scrum Master  
-Lucas et Angelo : Référent qualité  
-Jeremy : Référent livraison  
-Equipe LARJ : Developpeur  
+## 3. Utilisateurs cibles
 
-# Estimation de charge (en jours) par lot
-| Rôle | Activité | Charge estimée |
-| - | - | - |
-| Scrum Master | Anime le daily, tient le tableau à jour, remonte les blocages | 2 jour / semaine |
-| Réferent Qualité | Vérifie la définition de « terminé », l'accessibilité et les conventions avant fusion | 1 jour / semaine |
-| Référent Livraison | Prépare la démo, la version livrée et la note de version | 1 jour / semaine |
-| Developpeurs | Prend des tickets, code, teste, documente, relit le code d'un pair | 4 - 5 jours / semaine |
+| Utilisateurs | Besoins                             | Freins                    |
+| ------------ | ----------------------------------- | ------------------------- |
+| Randonneurs  | Trouver des randonnées              | Informations dispersées   |
+| Adhérents    | Consulter et s'inscrire aux sorties | Inscription par téléphone |
+| Responsables | Gérer les contenus et inscriptions  | Gestion peu centralisée   |
+
+## 4. Périmètre du projet
+
+**Inclus :**
+
+- Site vitrine avec CMS.
+- Catalogue et filtres de randonnées.
+- Carte et informations météo.
+- Favoris et inscriptions en ligne.
+
+**Exclu :**
+
+- Création d'une application mobile native.
+- Gestion des paiements en ligne.
+
+## 5. Contraintes
+
+- Adapter le site aux ordinateurs et mobiles.
+- Respecter l'accessibilité et le RGPD.
+- Utiliser des technologies adaptées au projet.
+- Limiter les ressources numériques inutiles (éco-conception).
+
+## 6. Risques et parades
+
+| Risques               | Parades                       |
+| --------------------- | ----------------------------- |
+| Retard du projet      | Suivre le planning            |
+| Bugs techniques       | Effectuer des tests réguliers |
+| Problèmes d'affichage | Tester sur plusieurs écrans   |
+| Perte de données      | Prévoir des sauvegardes       |
+
+## 7. Organisation de l'équipe et planning
+
+**Équipe :**
+
+- Scrum Master : Romain.
+- Développeur : Equipe LARJ.
+- Référent livraison : Jeremy.
+- Référent qualité : Lucas et Angelo.
+
+**Planning prévisionnel :**
+
+| Étapes               | Période        |
+| -------------------- | -------------- |
+| Analyse des besoins  | Semaine 1      |
+| Conception           | Semaine 2      |
+| Développement        | Semaines 3 à 5 |
+| Tests et corrections | Semaine 6      |
+
+## 8. Estimation de charge par lot
+
+| Lots                 | Charge estimée |
+| -------------------- | -------------: |
+| Analyse des besoins  |        3 jours |
+| Conception           |        5 jours |
+| Site vitrine CMS     |        7 jours |
+| Application web      |       10 jours |
+| Tests et corrections |        4 jours |
+| Livraison            |        2 jours |
+| **Total**            |   **31 jours** |
