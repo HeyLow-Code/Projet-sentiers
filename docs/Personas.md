@@ -16,7 +16,7 @@
 | - | - |
 | **Prénom et une phrase qui le résume** | Pierre / Traileur |
 | **Âge, situation, rapport à la randonnée** | 35 ans / Auto-entrepreneur dans la vente / Prépare des courses comme le grand raid ... |
-| **Appareil et conditions d'usage** | Utilise son téléphone le plus souvent uniquement pour putiliser les réseaux sociaux / Il a : Facebook, Instagram, Whatsapp, Tiktok, ... |
+| **Appareil et conditions d'usage** | Utilise son téléphone le plus souvent uniquement pour utiliser les réseaux sociaux / Il a : Facebook, Instagram, Whatsapp, Tiktok, ... |
 | **Aisance avec le numérique** | C'est l'un de ses outils de travail (5) |
 | **Ce qu'il veut faire sur le site ou l'application** | S'inscrire à des sorties, renconter un groupe avec qui faire des sentiers et pour se motiver mutuellement |
 | **Ce qui le freine ou l'agace aujourd'hui** | Il sort d'une grosse blessure / il n'aime pas la facilité / n'aime pas quand il est ralenti |
